@@ -1,3 +1,6 @@
+> **Ovia Inc fork** — We maintain this fork of [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) to evaluate and adapt always-on AI coworkers — agents that move between text, calls, and Slack, each with its own computer — for the agent services we build. Upstream credit: CopilotKit. License: MIT (see LICENSE). Our changes, when we publish them, will be noted here; everything else is the upstream project, documented below.
+
+
 <div align="center">
 
 # OpenDots
