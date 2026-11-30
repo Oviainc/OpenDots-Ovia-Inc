@@ -1,5 +1,84 @@
-> **Ovia Inc fork** — We maintain this fork of [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) to evaluate and adapt always-on AI coworkers — agents that move between text, calls, and Slack, each with its own computer — for the agent services we build. Upstream credit: CopilotKit. License: MIT (see LICENSE). Our changes, when we publish them, will be noted here; everything else is the upstream project, documented below.
+# Ovia Inc: OpenDots (fork of CopilotKit/OpenDots)
 
+![Ovia Inc — OpenDots demo poster, a chat that becomes a saved page in a Space](docs/demos/chat-to-space-poster.jpg)
+
+We maintain this fork of [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots), an open source template for always-on AI coworkers that move between text, calls, and Slack, each with its own computer. Upstream credit: CopilotKit. Licence: MIT (see LICENSE).
+
+**Our main site:** https://oviainc.github.io/ai-services/
+
+**Upstream repository:** https://github.com/CopilotKit/OpenDots
+
+## What this is
+
+The persistent coworker seat of the agent harnesses group in our collection, and the fork closest to the agent services offer:
+
+- The complete upstream project at the fork point: a self-hostable template for persistent agents, available on web and mobile, built with CopilotKit and AG-UI, as the upstream text below states.
+- Dots as named coworkers: each Dot works across text, voice calls, and Slack, with its own computer view, and a human review step where the upstream flow asks for approval before a draft is saved.
+- Spaces as the working home: documents created and revised with a Dot live in searchable Spaces, with page libraries, nested pages, and a visual editor, all in the local workspace database described upstream.
+- A template, not a hosted product, in upstream's own framing: the value is the starting structure (agent definitions, service connections, interface, and tools) that a team then adapts.
+
+Upstream carries about 6,827 stars at the time of this pass.
+
+## Story
+
+OpenDots opened as a public project under CopilotKit on September 29, 2026. The origin preserved in this repository is a shift in how agent work is presented: instead of a single chat window that forgets, a team gets named coworkers that persist, move between the channels where work already happens (text, calls, and Slack), and show their computer while they work, so a person can watch, approve, and keep the result as a page.
+
+We forked the project on October 5, 2026, at the October 2, 2026 snapshot (tip commit c2569bb), into the agent harnesses group of the Oviainc collection. In role, this fork is the persistent coworker seat: the always-on end of the harness shelf, beside the harness evaluation seats (agents-cli-ovia-inc-studio-labs, hermes-agent-ovia-inc) and the roster layer (agency-agents-ovia-inc).
+
+What we evaluate here is the coworker shape in practice:
+
+- **Persistence against sessions**: a Dot that keeps its place, its Space access, and its history against the session based chat shape used elsewhere in the collection.
+- **Channel breadth**: text, calls, and Slack from one agent definition: what carries across channels, and what has to be rebuilt per channel.
+- **Review as a product surface**: the ask, browse, approve, save flow in the upstream demo: whether approval stays fast enough that a person keeps using it.
+- **Self-hosting shape**: the template run on own infrastructure: services to connect, data that stays local, and the cost of keeping a coworker always on.
+
+Where the project fits our work:
+
+- **AI agents**: a direct fit: persistent coworkers are the form closest to the agent services we build, and the evaluation covers the full loop from request to saved, approved work.
+- **Context engineering**: Spaces, page history, and per Dot access are context made visible: what an agent can see is stated in the product, not hidden in a prompt.
+- **Business intelligence and data**: the Space library as a working record: pages, sources, and approvals that read as an operational history.
+- **Virtual production**: a lighter fit: a Dot as a production assistant that gathers, drafts, and files material into Spaces during a shoot or an edit.
+
+## Languages
+
+Upstream ships no translated README editions in this repository, so the French and Spanish editions of the Ovia section follow here; the upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. OpenDots figure sur l'étagère des harnais d'agents de notre collection comme le siège des collègues persistants : un modèle ouvert de collègues IA toujours actifs qui circulent entre le texte, les appels et Slack, chacun avec son propre ordinateur. Nous évaluons la persistance, la couverture des canaux, la révision humaine et la forme auto-hébergée.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. OpenDots está en el estante de arneses de agentes de nuestra colección como el puesto de compañeros persistentes: una plantilla abierta de compañeros de IA siempre activos que se mueven entre texto, llamadas y Slack, cada uno con su propio ordenador. Evaluamos la persistencia, la cobertura de canales, la revisión humana y la forma autoalojada.
+
+## Modifications by Ovia Inc
+
+Documentation only. Upstream code and content are unchanged from the fork point, except for documentation added by us: a short fork note on October 30, 2026, replaced by this expanded treatment (Ovia section, story, picture, language editions, and repository details) on November 30, 2026. Where a later commit in this repository says otherwise, that commit governs.
+
+## Sync status
+
+Moderately stale, by the numbers of this pass. This fork carries the October 2, 2026 snapshot (tip commit c2569bb) plus documentation commits of our own. A cross-repository compare at this pass records the fork as ahead by 1 documentation commit and behind by 70 commits, at merge base c2569bb, with upstream still active on November 30, 2026. No sync was applied in this pass; a reviewed sync is recommended in the rotation ledger.
+
+## Related repositories
+
+- [ai-services](https://github.com/Oviainc/ai-services): our flagship site: AI agents, machine learning in production, and AI products for business
+- [hermes-agent-ovia-inc](https://github.com/Oviainc/hermes-agent-ovia-inc): the self-improving agent seat of the harness shelf
+- [agency-agents-ovia-inc](https://github.com/Oviainc/agency-agents-ovia-inc): the roster layer of the agent collection: specialised agent definitions
+- [agents-cli-ovia-inc-studio-labs](https://github.com/Oviainc/agents-cli-ovia-inc-studio-labs): the agent lifecycle tooling seat: scaffold, evaluate, and deploy agents
+
+## Working with us
+
+Start from our site: https://oviainc.github.io/ai-services/: the contact form there is the fastest way to reach us.
+
+## Licence
+
+MIT, as recorded in the LICENSE file in this fork and upstream. Upstream credit remains with CopilotKit.
+
+---
+
+Ovia Inc: Artificial Intelligence and Context Engineering. Based in Canada, working wherever the work is.
+
+---
 
 <div align="center">
 
